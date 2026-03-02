@@ -1,0 +1,4 @@
+body{ -webkit-font-smoothing: antialiased; }
+.card{ border-radius:14px; }
+.btn{ border-radius:12px; }
+.badge{ border-radius:10px; }

@@ -1,0 +1,13 @@
+Options -Indexes
+ServerSignature Off
+
+<FilesMatch "^(config\.php|database\.sql|\.env)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "no-referrer"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>

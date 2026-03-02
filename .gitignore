@@ -1,0 +1,4 @@
+config.php
+reset_admin.php
+*.log
+.env
